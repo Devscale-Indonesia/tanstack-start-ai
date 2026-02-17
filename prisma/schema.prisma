@@ -1,0 +1,20 @@
+
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model Todo {
+  id       Int     @id @default(autoincrement())
+  content String
+}
+
+model Story {
+  id Int @id @default(autoincrement())
+  topic String
+  content String
+}
